@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "title": "Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",
+    "price": 109.95,
+    "description": "کوله‌پشتی مناسب برای استفادهٔ روزانه و پیاده‌روی در طبیعت. دارای فضای محافظ برای لپ‌تاپ تا 15 اینچ.",
+    "category": "پوشاک مردانه",
+    "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg",
+    "rating": {
+      "rate": 3.9,
+      "count": 120
+    }
+  },
+  {
+    "id": 2,
+    "title": "Mens Casual Premium Slim Fit T-Shirts",
+    "price": 22.3,
+    "description": "تی‌شرت اسلیم فیت مردانه با آستین بلند و دکمه‌دار، جنس باکیفیت.",
+    "category": "پوشاک مردانه",
+    "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_UL640_QL65_ML3_.jpg",
+    "rating": {
+      "rate": 4.1,
+      "count": 259
+    }
+  }
+]

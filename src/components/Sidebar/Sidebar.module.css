@@ -1,0 +1,12 @@
+.sidebar {
+  padding: 16px;
+  background: #fff;
+  border-radius: 4px;
+}
+.filterGroup + .filterGroup {
+  margin-top: 16px;
+}
+.filterGroup h4 {
+  margin-bottom: 8px;
+  font-size: 1rem;
+}
